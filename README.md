@@ -5,6 +5,7 @@ This project is a dynamic Sales Performance Dashboard for Brunto Electronic, Bui
 ## 📌Project Overview
 This project is a multi-faceted Sales and Customer Analytics Dashboard for Brunto Electronics, built using Microsoft Power Bi. The primary objectives was to transform raw sales and customer data into a dynamic and professional dashboard to help stakeholders monitor  key performance indicators (KPIs), analyze regional performance, and make data driven decisions. The project is a composed of two interconnected dashboards that provide a comprehensive overview of sales performance from different andles.
 ## Dashboard 1:Brunto Electronic Sales Performance Dashboard
+<img width="611" height="338" alt="BRUNTO DASHBOARD" src="https://github.com/user-attachments/assets/f653b8d2-2a14-494f-9333-f181496e9af8" />
 
 ## ✨**Key Features**
 -	**KPIS**: The dashboard prominently  displays a set of key performance indicators (KPIS) I calculated, including Total Sales, Maximum Sales, Average Sales, Minimum Sales, and Sales Percentage.
@@ -20,10 +21,6 @@ My methodology for this project was methodical to ensure accuracy and clarity.
 -	**DAX Calculations**: I used DAX (Data Analysis Expressions) to create all the custom measures for my KPIS, such as Average Sales and Sales Percentage.
 -	**Dashboard Design**: I designed a clean and professional dashboard, placing KPIs prominently at the top for quick reference. The visuals were chosen carefully to best represent the data and tell a clear story about the sales performance.
 
-
-## **Dashboard**
-
-
 ## 🗂️**Data Structure**:
 The raw data is a single, flat file containing a comprehensive record of sales transactions for Brunto Electronics.  It is organized onto columns and rows, making it suitable for  direct analysis in Power BI. The key fields in the dataset includes:
 
@@ -31,8 +28,6 @@ The raw data is a single, flat file containing a comprehensive record of sales t
 -	**Product Information**:  Items, Items Name.
 -	**Sales Metrics**: Total Sale, Units, Quantity
 -	**Sales Person Information**: Sales man name, and Manager
-
-
 
 ## 🛠️**Workflow**
 -	**Data Ingestion**: I imported the raw data into Power BI.
@@ -64,7 +59,6 @@ Based on my insights, I would recommend the following actions should be taking:
 
 
 ## Dashboard 2: Brunto Sales Performance by Sales Man and Manager Across Regions
-
 ## 📌**Project Overview**
 This dash board provides a detailed breakdown of sales performance across different regions, managers, and salespeople.
 
@@ -77,7 +71,7 @@ This dash board provides a detailed breakdown of sales performance across differ
 -	**Sales and Manager Tracking**: I used a table chart that provides a detailed view of Order Dates, Salesman, and Manager, ensuring accountability and a clear link between performance and personnel.
 
 ## Dashboard Preview
-
+<img width="612" height="343" alt="LINK4" src="https://github.com/user-attachments/assets/dcd3c16c-a964-458d-8f64-87a23d337743" />
 ##  📈**Key Findings**
 -	The West Region consistently shows the highest sales, which suggests it is a key growth driver for the company.
 -	The Central Region has a strong and consistent average sales performance, indicating a stable market.
